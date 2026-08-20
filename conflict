@@ -1,0 +1,15 @@
+=== GIT MERGE CONFLICT DEMO ===
+
+<<<<<<< HEAD
+This is the content from the main branch.
+The main branch says: "Welcome to the main project."
+=======
+This is the content from the feature branch.
+The feature branch says: "Welcome to the new feature."
+>>>>>>> feature
+
+The conflict occurs because both branches modified
+the same section of the file differently.
+
+To resolve the conflict, choose the version you want,
+or combine both versions, then remove the conflict markers.
